@@ -1,0 +1,6 @@
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore environment variables or local settings if you ever make them
+.env
